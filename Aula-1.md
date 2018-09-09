@@ -1,4 +1,4 @@
-# Aula 1
+
 Como todo bom projeto, vamos começar com um FAQ (frequently asked questions).
 
 ### De onde viemos e para onde vamos (na computação)? 
