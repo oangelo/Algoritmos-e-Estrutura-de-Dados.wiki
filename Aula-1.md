@@ -24,4 +24,10 @@ Muitas linguagens foram criadas e esquecidas, de maneira que, provavelmente, mui
 
 Não, não e não! Dificilmente uma só pessoa trabalha num programa sozinha, pois os programas têm ficado cada vez mais complexos e longos, de maneira que é importante desenvolver códigos que sejam claros e de fácil compreensão, possibilitando que terceiros possam dar manutenção e continuidade ao trabalho. Diferentemente de textos, códigos têm diferentes versões, sendo que as novas versões podem apresentar problemas (bugs) e às vezes é preciso voltar a versão anterior (revert).
 
-### Como gerenciar os m 
+### Como gerenciar códigos?
+
+Antigamente (mas até hoje algumas pessoas ainda fazem isto), os desenvolvedores mantinham diferentes versões dos arquivos dos programas em diferentes pastas numeradas denotando as diferentes versões. Qual o problema disto? Uma vez detectado um problema (bug) era impossível saber com precisão em que pasta (versão) continha um código sem erros, pois não era possível saber o que foi alterado em cada versão. Para resolver este tipo de problema, várias ferramentas foram desenvolvidas. Atualmente, a mais conhecida é o [Git](https://git-scm.com/).
+
+### Como desenvolver um "bom" código?
+
+O que pode ser considerado um bom código é subjetivo. Mas, em geral, alguma regras básicas podem ser citadas.
