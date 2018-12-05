@@ -12,3 +12,9 @@ Todos os trabalhos devem ser colocados na sua conta no Github, crie um repositó
 1. Implementar os operadores “+”, ”-”, “*” para a classe Matriz com as operações padrões de soma, subtração e multiplicação de matrizes.  Implementar também o operador “<<” para permitir imprimir um objeto Matriz através do comando “cout”. Criar testes para estes operadores! (Push até: 22/10/2018)
 
 1. Criar uma lista circular duplamente encadeada. A classe "CircularList" que encapsula essa lista deve ter um ponteiro "position" que aponta para algum "node" da lista. A lista precisa ter métodos para: pegar o valor para o qual "position" aponta; apagar o "node" para o qual "position" aponta e fazer "position" apontar para o próximo "node"; fazer "position" apontar para o próximo "node"; fazer "position" apontar para o "node" anterior. Além de outros métodos quem venham a ser necessários para uma boa utilização da classe. Testar o código! (Push até: 31/10/2018)
+
+1. Trabalho sobre custo computacional:
+	1. Escrever um resumo sobre custo computacional (dar referências, usar regras da ABNT) em um arquivo “RESUMO.MD” numa pasta “buscas_e_custo”.
+	1. Implementar a busca binária e a busca “ingênua”, as funções devem receber ponteiros definindo os elementos de início e fim da busca e o elemento a ser buscado.  A função deve retornar um ponteiro para a posição na qual se encontra o elemento de interesse, caso contrário, a função retorna um ponteiro nulo. Testar com gtests. (Colocar os códigos na pasta “buscas_e_custo/codigos”)
+	1. Realizar simulações computacionais para comprovar o custo computacional das duas buscas em números aleatórios, como foi feito em aula. Plotar os gráficos no gnuplot e disponibilizar os scripts utilizados no também no repositório. (colocar os arquivos em “buscas_e_custo/graficos”)
+	1. Adicionar ao resumo a sua análise sobre o custo computacional das buscas, com os gráficos e referências da literatura em (ABNT). 
